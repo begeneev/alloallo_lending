@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /call/
+Disallow: /kz-clinic/
 Disallow: /api/
 Sitemap: https://xn--80aa6aabasd.xn--p1ai/sitemap.xml
