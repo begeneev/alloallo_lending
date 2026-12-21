@@ -190,7 +190,13 @@ h1 span{color:var(--purple)}
    звоним командами AlloalloWidget.start()/stop(), состояние — getState().connectionStatus. Скрипт за раз загружен один:
    нажали другую карточку — старый убираем, грузим ее и сразу звоним. Кто говорит — по громкости голоса бота и микрофона. */
 (() => {
-  const WIDGETS = ["https://voice.nextbot.kz/embed/alloallo-widget.js?token=emb_6QH6nSOlF-E0XqabLcAWTkcaI7Dh0aWd81QULHTJfDY&environment=production&apiEndpoint=https://voice.nextbot.kz", "https://voice.nextbot.kz/embed/alloallo-widget.js?token=emb_CHDXJMSd_-XJHpya-T38S8b2doeFLk2r6ZoFDWqmbr0&environment=production&apiEndpoint=https://voice.nextbot.kz", "https://voice.nextbot.kz/embed/alloallo-widget.js?token=emb__KL-Z1HyDC3EMI7kX5PSsoAUqyWc_4TuMgVb7mPbkHk&environment=production&apiEndpoint=https://voice.nextbot.kz", "https://xn--j1ab.xn--80aa6aabasd.xn--p1ai/embed/alloallo-widget.js?token=emb_YbSPrqjU3iZsLu27lY4VFKY3Ex7v_86wxrEovLoueuQ&environment=production&apiEndpoint=https://xn--j1ab.xn--80aa6aabasd.xn--p1ai"];
+  // Порядок — как у карточек: «Чистый родник», «Здоровая семья», «Мастер Авто», «Жемчужина».
+  const WIDGETS = [
+    "https://xn--j1ab.xn--80aa6aabasd.xn--p1ai/embed/alloallo-widget.js?token=emb_VUape6HMBmhZ_CcPTZQ_m3tlq2z_GkgI9-EgXmU-AmI&environment=production&apiEndpoint=https://xn--j1ab.xn--80aa6aabasd.xn--p1ai",
+    "https://xn--j1ab.xn--80aa6aabasd.xn--p1ai/embed/alloallo-widget.js?token=emb_ry_mC5xH72nWeBaXMFdfnvBLWXrAgBG_elEIxN7lGCE&environment=production&apiEndpoint=https://xn--j1ab.xn--80aa6aabasd.xn--p1ai",
+    "https://xn--j1ab.xn--80aa6aabasd.xn--p1ai/embed/alloallo-widget.js?token=emb_WUje2s2p-IFJg6M5YLs6RZVJaNJqWJWnKEPPKozluSE&environment=production&apiEndpoint=https://xn--j1ab.xn--80aa6aabasd.xn--p1ai",
+    "https://xn--j1ab.xn--80aa6aabasd.xn--p1ai/embed/alloallo-widget.js?token=emb_96i3Cblsflc9xtkB7cykPZX_hVuhBkp7Cq0CDpHqG4k&environment=production&apiEndpoint=https://xn--j1ab.xn--80aa6aabasd.xn--p1ai"
+  ];
   const TX = {
     idle: null, loading: ["Готовим звонок…", "Пара секунд"],
     connecting: ["Соединяем…", "Если браузер спросит про микрофон, нажмите «Разрешить»"],
